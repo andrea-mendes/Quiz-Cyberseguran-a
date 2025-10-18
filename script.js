@@ -18,9 +18,7 @@ function verificarNomeAntesDeIr(event) {
 }
 const nome = localStorage.getItem("nomeUsuario");
 
-if (!nome) {
-    window.location.href = "index.html";
-}
+
 const questions = [
     
     {
@@ -173,6 +171,9 @@ function startQuiz() {
     nextButton.innerHTML = "Próxima";
     document.getElementById("myDiv").innerHTML = "";
     showQuestion();
+    if (!nome) {
+    window.location.href = "index.html";
+}
 }
 function resetState() {
     nextButton.style.display = "none";
@@ -266,5 +267,5 @@ nextButton.addEventListener("click", () => {
 });
 startQuiz();
  } catch (error) {
-    
+
  }
