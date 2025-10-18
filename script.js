@@ -255,11 +255,16 @@ function handleNextButton() {
         showScore();
     }
 }
+try {
 nextButton.addEventListener("click", () => {
     if (currentQuestionIndex < questions.length) {
        handleNextButton();
     } else {
         startQuiz();
     }
+    
 });
 startQuiz();
+ } catch (error) {
+    
+ }
